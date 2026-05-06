@@ -11,6 +11,6 @@ public class Vino extends ProductoBase {
 
     @Override
     public String ObtenerDescripcion() {
-        return "Vino " + getNombre() + " tamaño " + tipo + " -$" + getPreciobase();
+        return "Vino " + getNombre() +  tipo + " -$" + getPreciobase();
     }
 }

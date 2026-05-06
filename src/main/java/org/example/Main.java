@@ -10,20 +10,25 @@ public class Main {
 
     public static void main(String[] args) {
 
-        ProductoBase productoB = new Pizza(0, "Pizza Napoletana", 8.5, CategoriaProducto.PLATO_FUERTE, "Mediano");
-        ProductoBase productoB1 = new Pizza(1, "Pizza Margherita", 10, CategoriaProducto.PLATO_FUERTE, "Grande");
-        ProductoBase productoB2 = new Pizza(2, "Pizza Marinara", 12, CategoriaProducto.PLATO_FUERTE, "Grande");
-        ProductoBase productoB3 = new Pizza(3, "Pizza Romana", 6, CategoriaProducto.PLATO_FUERTE, "Pequeña");
-        ProductoBase productoB4 = new Pizza(4, "Pizza Quattro Formaggi", 7.5, CategoriaProducto.PLATO_FUERTE, "Mediano");
-        ProductoBase productoB5 = new Pizza(5, "Pizza Capricciosa", 5.5, CategoriaProducto.PLATO_FUERTE, "Pequeña");
-        ProductoBase productoB6 = new Vino(6, "Pinot Noir", 9, CategoriaProducto.BEBIDA, "Vino Tinto");
-        ProductoBase productoB7 = new Vino(7, "Merlot", 10, CategoriaProducto.BEBIDA, "Vino Tinto");
-        ProductoBase productoB8 = new Vino(8, "Malbec", 8, CategoriaProducto.BEBIDA, "Vino Tinto");
-        ProductoBase productoB9 = new Vino(9, "Sauvignon Blanc", 12, CategoriaProducto.BEBIDA, "Vino Blanco");
-        ProductoBase productoB10 = new Vino(10, "Pinot Grigio", 11.5, CategoriaProducto.BEBIDA, "Vino Blanco");
-        ProductoBase productoB11 = new Postres(11,"Tiramisú", 13.5, CategoriaProducto.POSTRE, "Cafe");
-        ProductoBase productoB12 = new Postres(12,"Gelato", 10.5, CategoriaProducto.POSTRE, "Pistacho");
-        ProductoBase productoB13 = new Postres(13,"Amaretti", 9.5, CategoriaProducto.POSTRE, "Agridulce");
+
+        ProductoBase productoB = new Entradas(1, "Bruschettas Clásicas",4.8, CategoriaProducto.ENTRADA);
+        ProductoBase productoB1 = new Entradas(2, "Caprese", 5, CategoriaProducto.ENTRADA);
+        ProductoBase productoB2 = new Entradas(3, "Caponata", 7.4, CategoriaProducto.ENTRADA);
+        ProductoBase productoB3 = new Entradas(4, "Panzerotti", 6, CategoriaProducto.ENTRADA);
+        ProductoBase productoB4 = new Pizza(5, "Pizza Margherita", 10, CategoriaProducto.PLATO_FUERTE, "Grande");
+        ProductoBase productoB5 = new Pizza(0, "Pizza Napoletana", 8.5, CategoriaProducto.PLATO_FUERTE, "Mediano");;
+        ProductoBase productoB6 = new Pizza(6, "Pizza Marinara", 12, CategoriaProducto.PLATO_FUERTE, "Grande");
+        ProductoBase productoB7 = new Pizza(7, "Pizza Romana", 6, CategoriaProducto.PLATO_FUERTE, "Pequeña");
+        ProductoBase productoB8 = new Pizza(8, "Pizza Quattro Formaggi", 7.5, CategoriaProducto.PLATO_FUERTE, "Mediano");
+        ProductoBase productoB9 = new Pizza(9, "Pizza Capricciosa", 5.5, CategoriaProducto.PLATO_FUERTE, "Pequeña");
+        ProductoBase productoB10 = new Vino(10, "Pinot Noir", 9, CategoriaProducto.BEBIDA, "Vino Tinto");
+        ProductoBase productoB11 = new Vino(11, "Merlot", 10, CategoriaProducto.BEBIDA, "Vino Tinto");
+        ProductoBase productoB12 = new Vino(12, "Malbec", 8, CategoriaProducto.BEBIDA, "Vino Tinto");
+        ProductoBase productoB13 = new Vino(13, "Sauvignon Blanc", 12, CategoriaProducto.BEBIDA, "Vino Blanco");
+        ProductoBase productoB14 = new Vino(14, "Pinot Grigio", 11.5, CategoriaProducto.BEBIDA, "Vino Blanco");
+        ProductoBase productoB15 = new Postres(15,"Tiramisú", 13.5, CategoriaProducto.POSTRE, "Cafe");
+        ProductoBase productoB16 = new Postres(16,"Gelato", 10.5, CategoriaProducto.POSTRE, "Pistacho");
+        ProductoBase productoB17 = new Postres(17,"Amaretti", 9.5, CategoriaProducto.POSTRE, "Agridulce");
 
 
         ArrayList<ProductoBase> productos = new ArrayList<>();
@@ -41,6 +46,10 @@ public class Main {
         productos.add(productoB11);
         productos.add(productoB12);
         productos.add(productoB13);
+        productos.add(productoB14);
+        productos.add(productoB15);
+        productos.add(productoB16);
+        productos.add(productoB17);
 
         int opcion = 0;
         while (opcion != 5) {

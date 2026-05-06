@@ -11,6 +11,6 @@ public class Postres extends ProductoBase{
 
     @Override
     public String ObtenerDescripcion() {
-        return "Postre " + getNombre() + " tamaño " + sabor + " -$" + getPreciobase();
+        return "Postre " + getNombre() +  sabor + " -$" + getPreciobase();
     }
 }
