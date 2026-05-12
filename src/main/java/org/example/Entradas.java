@@ -2,8 +2,8 @@ package org.example;
 
 public class Entradas extends ProductoBase{
 
-    public Entradas(int id, String nombre, double preciobase, CategoriaProducto categoria) {
-        super(id, nombre, preciobase, categoria);
+    public Entradas(int id, String nombre, double preciobase, CategoriaProducto categoria, int cantidad) {
+        super(id, nombre, preciobase, categoria, cantidad);
     }
 
 

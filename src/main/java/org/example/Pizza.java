@@ -4,8 +4,8 @@ public class Pizza extends ProductoBase {
 
     private String tamanio;
 
-    public Pizza(int id, String nombre, double preciobase, CategoriaProducto categoria, String tamanio) {
-        super(id, nombre, preciobase, categoria);
+    public Pizza(int id, String nombre, double preciobase, CategoriaProducto categoria, String tamanio, int cantidad) {
+        super(id, nombre, preciobase, categoria, cantidad);
         this.tamanio = tamanio;
     }
 
